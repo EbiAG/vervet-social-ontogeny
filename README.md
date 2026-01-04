@@ -1,4 +1,4 @@
-# Vervet Social
+# Vervet Social Ontogeny
 Data and code for the manuscript **From kin to spatial proximity conspecifics: social network reorganisation in developing juvenile vervet monkeys**  
 DOI: https://doi.org/10.64898/2025.12.24.696368  
 
@@ -24,4 +24,5 @@ The details of the folders are:
 - functions/: R scripts with helper functions for data analysis and plotting.  
 - plots/: Output from the plotting script in the scripts folder.  
 - scripts/: R scripts for creating the edgelists, running the statistical analysis, and for plotting. The scripts are numbered and should be run in numerical order to replicate the results in the manuscript.  
+
   
